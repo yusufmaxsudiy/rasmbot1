@@ -1,0 +1,4 @@
+opencv-contrib-python-headless>=4.8
+numpy>=1.24
+python-telegram-bot>=21.0
+ultralytics>=8.3   # o'qitilgan YOLO modelini ishlatish uchun (torch ham o'rnatiladi, katta)

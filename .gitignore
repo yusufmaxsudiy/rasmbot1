@@ -1,0 +1,9 @@
+eski/
+eski2/
+__pycache__/
+muhit/
+passport_dataset/
+passport_images/
+*.jpg
+*.png
+*.zip
